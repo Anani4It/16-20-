@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Пользовательские формы</title>
+    <style>
+        .form-container {
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Форма 1: Основная информация</h2>
+        <form id="form1" onsubmit="handleSubmit(event, 'form1')">
+            <label>Имя: <input type="text" name="name" required></label><br>
+            <label>Возраст: <input type="number" name="age" min="1" max="120" required></label><br>
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+
+    <div class="form-container">
+        <h2>Форма 2: Контактная информация</h2>
+        <form id="form2" onsubmit="handleSubmit(event, 'form2')">
+            <label>Email: <input type="email" name="email" required></label><br>
+            <label>Телефон: <input type="tel" name="phone" pattern="\+375\ (25|29|33|44|17|16|15|14|13|12|11|10|9|8|7|6|5|4|3|2|1)\ \d{3}-\d{2}-\d{2}" required></label><br>
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+
+    <div class="form-container">
+        <h2>Форма 3: Выбор предпочтений</h2>
+        <form id="form3" onsubmit="handleSubmit(event, 'form3')">
+            <label>Выберите ваш любимый цвет:</label>
+            <select name="color" required>
+                <option value="">--Выберите--</option>
+                <option value="red">Красный</option>
+                <option value="blue">Синий</option>
+                <option value="green">Зеленый</option>
+            </select><br>
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+
+    <div class="form-container">
+        <h2>Форма 4: Подписка на новости</h2>
+        <form id="form4" onsubmit="handleSubmit(event, 'form4')">
+            <label>Подписаться на новости: <input type="checkbox" name="subscribe" required></label><br>
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+
+    <div class="form-container">
+        <h2>Форма 5: Уведомления</h2>
+        <form id="form5" onsubmit="handleSubmit(event, 'form5')">
+            <label>Получать уведомления: 
+                <input type="radio" name="notifications" value="yes" required> Да
+                <input type="radio" name="notifications" value="no"> Нет
+            </label><br>
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+
+    <div class="form-container">
+        <h2>Форма 6: Обратная связь</h2>
+        <form id="form6" onsubmit="handleSubmit(event, 'form6')">
+            <label>Сообщение:</label><br>
+            <textarea name="message" required></textarea><br>
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+
+    <div class="form-container">
+        <h2>Форма 7: Оценка</h2>
+        <form id="form7" onsubmit="handleSubmit(event, 'form7')">
+            <label>Оцените наш сервис (1-5): 
+                <input type="number" name="rating" min="1" max="5" required>
+            </label><br>
+            <button type="submit">Отправить</button>
+        </form>
+    </div>
+
+    <script>
+        function handleSubmit(event, formId) {
+            event.preventDefault(); // Остановить стандартное поведение формы
+
+            const form = document.getElementById(formId);
+            const formData = new FormData(form);
+            let output = `Данные из ${formId}:\n`;
+
+            formData.forEach((value, key) => {
+                output += `${key}: ${value}\n`;
+            });
+
+            // Вывод данных в диалоговом окне
+            alert(output);
+        }
+    </script>
+</body>
+</html>

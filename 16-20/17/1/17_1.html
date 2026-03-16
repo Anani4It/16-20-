@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>User Form</title>
+</head>
+<body>
+<form id="myForm">
+<input value="Нажми меня" onclick="alert('Клик!')" type="button">
+<input type="button" onclick="countRabbits()" value="Считать кроликов!">
+<input id="elem" type = "button" value="Нажми меня!">
+<button onclick="alert(this.innerHTML)">Нажми меня</button>
+<input id="elem1" type="button" value="Нажми меня">
+</form>
+<form onclick="alert('form')">FORM
+    <div onclick="alert('div')">DIV
+        <p onclick="alert('p')">P</p>
+    </div>
+</form>
+<!-- события мыши -->
+<div class="box" id="mouseBox">Наведи на меня</div>
+<p class="message" id="mouseMessage"></p>
+<!-- события клавиатуры -->
+<input type="text" id="keyInput" placeholder="Начните печатать...">
+<p class="message1" id="keyMessage"></p>
+<!-- Drag&DROP события-->
+<div class="draggable" draggable="true" id="draggableBox">Перетащи меня</div>
+<div class="dropzone" id="dropZone">Сбрось сюда</div>
+<!--события указателя-->
+<div class="pointer-box" id="pointerBox">Нажми и отпусти меня</div>
+<p class="message2" id="pointerMessage"></p>
+<!--события полосы прокрутки-->
+<div class="scrollable" id="scrollableDiv">
+    <p>Содержимое для прокрутки. Содержимое для прокрутки. Содержимое для прокрутки.</p>
+    <p>Содержимое для прокрутки. Содержимое для прокрутки. Содержимое для прокрутки.</p>
+    <p>Содержимое для прокрутки. Содержимое для прокрутки. Содержимое для прокрутки.</p>
+    <p>Содержимое для прокрутки. Содержимое для прокрутки. Содержимое для прокрутки.</p>
+    <p>Содержимое для прокрутки. Содержимое для прокрутки. Содержимое для прокрутки.</p>
+</div>
+<p class="message3" id="scrollMessage">Прокружите вниз!</p>
+  <!--событие сенсорных экранов-->
+  <div class="touch-box" id="touchBox">Нажми на меня</div>
+<p class="message4" id="touchMessage"></p>
+<!--таймер-->
+<div class="timer" id="timer">10</div>
+<button id="startButton">Запустить таймер</button>
+<p class="message5" id="timerMessage"></p>
+<script src="script.js"></script>
+</body>
+</html>

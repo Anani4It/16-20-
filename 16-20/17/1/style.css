@@ -1,0 +1,142 @@
+body*{
+    margin: 10px;
+    border: 1px solid blue;
+    font-family: Arial, sans-serif; /* Шрифт для всего тела */
+  background-color: #f0f4f8; /* Светлый фон */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Центрируем контент по горизонтали */
+  padding: 50px; /* Отступ */
+  font-family: Arial, sans-serif; background-color: #f0f0f0; color: #333;
+}
+h1 {
+    color: #333; /* Цвет заголовка */
+    text-align: center; /* Центрируем заголовок */
+  }
+  
+  input[type="button"], button {
+    background-color: #007BFF; /* Цвет фона кнопки */
+    color: white; /* Цвет текста кнопки */
+    border: none; /* Убираем рамку */
+    padding: 10px; /* Внутренние отступы */
+    border-radius: 5px; /* Скругление углов */
+    cursor: pointer; /* Указатель мыши */
+    font-size: 16px; /* Размер шрифта */
+    transition: background-color 0.3s; /* Плавный переход фона */
+  }
+  
+  input[type="button"]:hover, button:hover {
+    background-color: #0056b3; /* Тёмно-синий цвет при наведении */
+  }
+  
+  form {
+    background-color: #ffffff; /* Цвет фона формы */
+    border: 1px solid #ddd; /* Рамка формы */
+    padding: 20px; /* Внутренние отступы формы */
+    border-radius: 10px; /* Скругление углов формы */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Тень для формы */
+    max-width: 400px; /* Максимальная ширина формы */
+    width: 100%; /* Ширина формы 100% */
+    margin: 20px 0; /* Отступы сверху и снизу */
+  }
+  
+  div {
+    margin: 10px 0; /* Отступы для div */
+  }
+  
+  p {
+    margin: 10px 0; /* Отступы для p */
+    color: #555; /* Цвет текста параграфа */
+  }
+  
+  button {
+    margin-top: 10px; /* Отступ сверху для кнопки */
+  }
+  #myForm {
+    background-color: #e0e0ff; /* Спокойный фиолетовый цвет */
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column; /* Располагаем кнопки в столбик */
+    gap: 10px; /* Промежуток между кнопками */
+  }
+
+  .box { 
+    width: 200px; 
+    height: 200px; 
+    background-color: #6200ea; 
+    margin: 20px; display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    transition: transform 0.2s; 
+}
+  .box:hover { 
+    transform: scale(1.1); 
+}
+  .message { 
+    margin-top: 10px; 
+}
+  input { 
+    padding: 10px; 
+    margin-top: 20px; 
+    width: 200px; 
+    border: 2px solid #6200ea; 
+    border-radius: 5px; 
+}
+  .message1 { 
+    margin-top: 10px; 
+}
+  .draggable { 
+    width: 100px; 
+    height: 100px; 
+    background-color: #6200ea; 
+    margin: 20px; cursor: grab; 
+}
+.dropzone { 
+    width: 300px; 
+    height: 300px; 
+        border: 2px dashed #6200ea; 
+        display: flex; 
+        align-items: center; 
+        justify-content: center; 
+    }
+pointer-box { 
+    width: 200px; 
+    height: 200px; 
+    background-color: #6200ea; 
+    margin: 20px; display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+.message2 { 
+    margin-top: 10px; 
+}
+.scrollable { 
+    width: 300px; 
+    height: 200px; 
+    overflow-y: scroll; 
+    border: 2px solid #6200ea; 
+    padding: 10px; 
+}
+.message3 { 
+    margin-top: 10px; 
+}
+.touch-box { 
+    width: 200px; 
+    height: 200px; 
+    background-color: #6200ea; 
+    margin: 20px; display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+.message4 { 
+    margin-top: 10px; 
+}
+.timer { 
+    font-size: 24px; 
+}
+.message5 { 
+    margin-top: 10px; 
+}
+
+  

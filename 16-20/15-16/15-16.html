@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Анкета</title>
+</head>
+<body>
+    <h2>Анкета</h2>
+    <form action="index.php" method="POST">
+        <label for="surname">Фамилия:</label><br>
+        <input type="text" id="surname" name="surname" required><br><br>
+
+        <label for="name">Имя:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="wishes">Пожелания:</label><br>
+        <textarea id="wishes" name="wishes" rows="4" cols="50"></textarea><br><br>
+
+        <input type="submit" value="Отправить">
+        <input type="reset" value="Очистить">
+    </form>
+</body>
+</html>
